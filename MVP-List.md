@@ -1,4 +1,4 @@
-# MVP List
+
 GymWhale2.0 is a reproduction of Gymwhale, but in python. GymWhale2.0 is a clone is popular fitness apparel and accessory brand. GymWhale2.0 allows users to browse and search products on a stylish and modern website, as well as leave reviews and comments on a product. 
 ## 1. Hosting on TBD
 
